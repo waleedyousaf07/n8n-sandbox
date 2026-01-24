@@ -39,8 +39,8 @@
     },
     {
       "id": "10577345-0f96-42bf-a5db-7f9f205f7359",
-      "name": "OpenAI Chat Model",
-      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "name": "Gemini Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
       "position": [
         -500,
         880
@@ -49,14 +49,14 @@
         "model": {
           "__rl": true,
           "mode": "list",
-          "value": "gpt-4o-mini"
+          "value": "gemini-3-flash-preview"
         },
         "options": {}
       },
       "credentials": {
-        "openAiApi": {
+        "googleGeminiApi": {
           "id": "credential-id",
-          "name": "openAiApi Credential"
+          "name": "googleGeminiApi Credential"
         }
       },
       "typeVersion": 1.2
@@ -92,8 +92,8 @@
     },
     {
       "id": "6fdea8df-7cb4-4418-8dab-e5faa9e76b6b",
-      "name": "OpenAI Chat Model1",
-      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "name": "Gemini Chat Model1",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
       "position": [
         -80,
         820
@@ -102,14 +102,14 @@
         "model": {
           "__rl": true,
           "mode": "list",
-          "value": "gpt-4o-mini"
+          "value": "gemini-3-flash-preview"
         },
         "options": {}
       },
       "credentials": {
-        "openAiApi": {
+        "googleGeminiApi": {
           "id": "credential-id",
-          "name": "openAiApi Credential"
+          "name": "googleGeminiApi Credential"
         }
       },
       "typeVersion": 1.2
@@ -166,8 +166,8 @@
     },
     {
       "id": "f3d91646-6d7b-4270-85bc-0e4684bbd0d0",
-      "name": "OpenAI Chat Model2",
-      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "name": "Gemini Chat Model2",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
       "position": [
         420,
         1100
@@ -176,14 +176,14 @@
         "model": {
           "__rl": true,
           "mode": "list",
-          "value": "gpt-4o-mini"
+          "value": "gemini-3-flash-preview"
         },
         "options": {}
       },
       "credentials": {
-        "openAiApi": {
+        "googleGeminiApi": {
           "id": "credential-id",
-          "name": "openAiApi Credential"
+          "name": "googleGeminiApi Credential"
         }
       },
       "typeVersion": 1.2
@@ -288,7 +288,7 @@
         ]
       ]
     },
-    "OpenAI Chat Model": {
+    "Gemini Chat Model": {
       "ai_languageModel": [
         [
           {
@@ -299,7 +299,7 @@
         ]
       ]
     },
-    "OpenAI Chat Model1": {
+    "Gemini Chat Model1": {
       "ai_languageModel": [
         [
           {
@@ -310,7 +310,7 @@
         ]
       ]
     },
-    "OpenAI Chat Model2": {
+    "Gemini Chat Model2": {
       "ai_languageModel": [
         [
           {
